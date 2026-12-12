@@ -1,0 +1,6 @@
+{
+  "name": "Ultron Control",
+  "description": "Enterprise Command Center and Next-Gen WebView connection studio for Termux and local server nodes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

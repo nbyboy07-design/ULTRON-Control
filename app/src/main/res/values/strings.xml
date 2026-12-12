@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Ultron Control</string>
+    <string name="brand_title">ULTRON CONTROL</string>
+    <string name="brand_subtitle">Enterprise Command Center • Next-Gen WebView</string>
+    <string name="status_offline">OFFLINE</string>
+    <string name="status_authenticated">AUTHENTICATED SESSION</string>
+    <string name="status_ready">STANDBY SESSION</string>
+    <string name="card_connection_title">Server Connection Studio</string>
+    <string name="label_active_node_url">Active Server Node URL</string>
+    <string name="helper_session_cookie">Session cookie will be retained. Press \u2018Base Root\u2019 after first login to bypass link expiration.</string>
+    <string name="btn_connect_dashboard">Connect to Dashboard</string>
+    <string name="btn_open_base_root">Open Base Root</string>
+    <string name="card_diagnostics_title">Host &amp; Network Diagnostics</string>
+    <string name="card_device_title">Authorized Device Identity</string>
+    <string name="cta_authenticate_launch">AUTHENTICATE &amp; LAUNCH ULTRON</string>
+</resources>
